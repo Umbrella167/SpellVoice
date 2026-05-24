@@ -1,0 +1,11 @@
+{
+  "api_key": "YOUR_API_KEY_HERE",
+  "resource_id": "YOUR_RESOURCE_ID_HERE",
+  "recognize_url": "YOUR_RECOGNIZE_URL_HERE",
+  "record_key": "v",
+  "exit_key": "esc",
+  "auto_type_in_game": false,
+  "scene_prompt": "",
+  "hotwords": [],
+  "profane_map": {}
+}
